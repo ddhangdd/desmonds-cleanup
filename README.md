@@ -1,6 +1,29 @@
-# Desmond’s Cleanup 1.5
+<h1 align="center">
+  <br>
+  <img src="Resources/AppIcon.png" alt="Desmond’s Cleanup" width="150">
+  <br>
+  Desmond’s Cleanup
+  <br>
+</h1>
 
-Desmond’s Cleanup looks for leftover files from removed Mac apps. It runs locally on demand. It is built for Apple silicon and targets macOS 15 or later using native SwiftUI, AppKit, Foundation and Security frameworks with zero external dependencies. Local builds are ad hoc signed without Developer ID notarization.
+<h3 align="center">Find orphaned files left behind by removed Mac apps</h3>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Version-1.5.svg?size=sm&mode=dark"><img alt="Version 1.5" src="https://shieldcn.dev/badge/Version-1.5.svg?size=sm&mode=light"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/macOS-15%2B.svg?variant=secondary&logo=apple&size=sm&mode=dark"><img alt="macOS 15+" src="https://shieldcn.dev/badge/macOS-15%2B.svg?variant=secondary&logo=apple&size=sm&mode=light"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Swift-SwiftUI.svg?variant=secondary&logo=swift&size=sm&mode=dark"><img alt="Swift and SwiftUI" src="https://shieldcn.dev/badge/Swift-SwiftUI.svg?variant=secondary&logo=swift&size=sm&mode=light"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Full%20Disk%20Access-Off.svg?variant=secondary&size=sm&mode=dark"><img alt="Full Disk Access Off" src="https://shieldcn.dev/badge/Full%20Disk%20Access-Off.svg?variant=secondary&size=sm&mode=light"></picture>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/License-Apache%202.0%20%2B%20Commons%20Clause.svg?variant=ghost&size=sm&mode=dark"><img alt="Apache 2.0 + Commons Clause" src="https://shieldcn.dev/badge/License-Apache%202.0%20%2B%20Commons%20Clause.svg?variant=ghost&size=sm&mode=light"></picture></a>
+</p>
+
+<p align="center">
+  <a href="#first-scan"><b>First scan</b></a> ·
+  <a href="#what-it-checks"><b>What it checks</b></a> ·
+  <a href="#build-and-test"><b>Build &amp; test</b></a> ·
+  <a href="#source-and-licensing"><b>Licensing</b></a>
+</p>
+
+**Desmond’s Cleanup is a lightweight, standalone macOS utility that detects leftover files and folders from previously uninstalled apps.** It runs locally on demand, requires no Full Disk Access, uses only native Apple frameworks (SwiftUI, AppKit, Foundation, Security) with zero external dependencies, and complements tools like AppCleaner. Local builds target Apple silicon on macOS 15 or later and are ad hoc signed without Developer ID notarization.
 
 ## First scan
 
