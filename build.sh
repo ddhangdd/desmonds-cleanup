@@ -10,6 +10,7 @@ swiftc "${flags[@]}" Sources/{Model,Locations,Design,Coverage}.swift Tools/Icon.
 iconutil -c icns .build/DesmondCleanup.iconset -o "$app/Resources/DesmondCleanup.icns"
 cp Resources/Info.plist "$app/"
 cp Resources/*.txt "$app/Resources/"
+if [[ -f Resources/AppIcon.png ]]; then cp Resources/AppIcon.png "$app/Resources/"; fi
 swiftc "${flags[@]}" -O -whole-module-optimization Sources/*.swift -o "$app/MacOS/DesmondCleanup"
 codesign --force --sign - --timestamp=none "$bundle"
 codesign --verify --strict --verbose=1 "$bundle"

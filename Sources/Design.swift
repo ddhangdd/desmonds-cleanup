@@ -75,7 +75,34 @@ struct Tile: View {
 
 struct Art: View {
     var icon = false
+    private static let bundledIcon: NSImage? = {
+        if let url = Bundle.main.url(forResource: "AppIcon", withExtension: "png"),
+           let image = NSImage(contentsOf: url) {
+            return image
+        }
+        let local = URL(fileURLWithPath: "Resources/AppIcon.png")
+        return NSImage(contentsOf: local)
+    }()
+
     var body: some View {
+        if icon, let img = Self.bundledIcon {
+            GeometryReader { geo in
+                let side = min(geo.size.width, geo.size.height)
+                let inner = side * 0.88
+                Image(nsImage: img)
+                    .resizable()
+                    .interpolation(.high)
+                    .frame(width: inner, height: inner)
+                    .shadow(color: .black.opacity(0.24), radius: max(2, side * 0.05), y: max(1, side * 0.03))
+                    .frame(width: geo.size.width, height: geo.size.height)
+            }
+            .accessibilityHidden(true)
+        } else {
+            vectorBody
+        }
+    }
+
+    private var vectorBody: some View {
         Canvas { c, sz in
             let scale = min(sz.width / (icon ? 228 : 460),sz.height / (icon ? 228 : 232))
             c.translateBy(x:sz.width/2,y:sz.height/2)
