@@ -1,0 +1,6 @@
+Desmond’s Cleanup • 1.5
+Orphan search adapted from Pearcleaner by Alin Lupascu (alienator88).
+https://github.com/alienator88/Pearcleaner/tree/7724df7111bff82ae243301cf701992ef05ecf19
+Pearcleaner/Logic/ReversePathsFetch.swift, Conditions.swift and Locations.swift have been modified.
+The full Apache License 2.0 with Commons Clause is included in Pearcleaner-LICENSE.txt.
+This is an independent utility. It is not affiliated with Pearcleaner or Ghost Buster Pro.
